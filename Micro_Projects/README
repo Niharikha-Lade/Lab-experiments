@@ -1,1 +1,64 @@
+C Programming – Practical Programs
 
+Aim
+
+To develop and implement C programs using different programming concepts such as structures, arrays, pointers, functions, file handling and dynamic memory allocation.
+
+Programs List
+
+1. Age Calculator Using Date of Birth
+
+Description:
+A C program to calculate a person's age by taking the date of birth as input and obtaining the current date from the system.
+
+Concepts Used:
+
+- Structures
+- Date and Time Functions
+- Conditional Statements
+
+2. Student Record Management System
+
+Description:
+A menu-driven C program to add, display, search and update student records using structures and binary file handling.
+
+Concepts Used:
+
+- Structures
+- Arrays of Structures
+- File Handling
+- "fwrite()" and "fread()"
+
+3. Two-Player Tic-Tac-Toe Game
+
+Description:
+A two-player game using a 3×3 board. The program accepts player moves and identifies the winner, draw or invalid move.
+
+Concepts Used:
+
+- 2-D Arrays
+- User-Defined Functions
+- Loops
+- Conditional Statements
+
+4. Contact Book Using Dynamic Memory Allocation
+
+Description:
+A C program to add, search, delete and display contacts using dynamic memory allocation.
+
+Concepts Used:
+
+- Structures
+- Pointers
+- "malloc()" and "realloc()"
+- String Handling Functions
+
+Software Requirements
+
+- C Compiler (GCC)
+- Visual Studio Code / Code::Blocks
+- Windows or Linux Operating System
+
+Conclusion
+
+These programs help to understand and implement important C programming concepts through practical applications.
